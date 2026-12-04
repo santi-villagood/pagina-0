@@ -53,7 +53,7 @@ h2{font-size:clamp(2.2rem,5.5vw,4.2rem);font-weight:800;max-width:16ch;margin-bo
 .plan li{margin-bottom:6px}
 .price{font:800 1.5rem var(--d)}
 /* HISTORIA PINEADA */
-.story{height:560vh;padding:0;background:var(--ink);color:#fff}
+.story{height:300vh;padding:0;background:var(--ink);color:#fff}
 .pin{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;max-width:1120px;margin:0 auto;padding:0 24px}
 .pin h2{max-width:12ch;font-size:clamp(2rem,4.6vw,3.6rem)}
 .steps{position:relative;height:230px;margin-top:20px}
